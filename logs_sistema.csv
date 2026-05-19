@@ -1,0 +1,6 @@
+Timestamp,Nivel,Mensagem
+2026-05-19 10:15:00,INFO,Usuário Admin realizou login com sucesso.
+2026-05-19 10:16:22,WARNING,Uso de memória RAM ultrapassou 80%.
+2026-05-19 10:18:05,CRITICAL,Falha na conexão com o banco de dados principal.
+2026-05-19 10:20:11,INFO,Backup diário agendado com sucesso.
+2026-05-19 10:22:45,CRITICAL,Espaço em disco totalmente esgotado no Rack-03.

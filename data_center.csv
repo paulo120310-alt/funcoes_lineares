@@ -1,0 +1,6 @@
+Rack,Servidor,Temperatura_C
+Rack-A,SRV-Web-01,68.5
+Rack-A,SRV-DB-01,78.2
+Rack-B,SRV-App-02,71.0
+Rack-C,SRV-Core-01,82.4
+Rack-C,SRV-Backup,65.0
